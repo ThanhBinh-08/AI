@@ -25,7 +25,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const IMPACT_TAG = `(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]function(){(c[p].a=c[p].a[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7838315-3bc8-4c06-bc92-e779b2a5e4c11.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');`;
+const IMPACT_TAG = `(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7838315-3bc8-4c06-bc92-e779b2a5e4c11.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
